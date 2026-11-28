@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagina 2 articulos</title>
+    <!--La pagina con sus dos archivos linkeados, inicio y articulo-->
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/articulo.css">
+
+</head>
+<body>
+    <!--La barra de arriba, el logo, el menú y el boton-->
+    <header>
+        <div class="logo">FastCar</div>
+        <nav>
+        <a href="index.html">Inicio</a>
+        <!--Es la pagina donde estamos ahora -->
+        <a href="articulo.html" class="activo">Artículos</a>
+        <a href="#">Categorías</a>
+        <a href="#">Contacto</a>
+        </nav>
+        <button class="suscribete"> Suscríbete</button>
+    </header>
+    <!--Esto es como el cuerpo de la pagina, con las dos columnas, a la izquierda y el panel a la derecha-->
+    <div class="navegacion">
+        <a href="index.html">Inicio</a>
+        <a href="articulo.html">Artículos</a>
+        Mantenimiento
+    </div>
+
+    <div class="pagina">
+    <!--Es la columna de la izquierda, todo el articulo completo-->
+
+    <main class="articulo"><!--Es el cuadro de color con el tema en este caso Mantenimiento-->
+        <span class="etiqueta">Mantenimiento</span>
+        <h1>Cómo revisar el aceite de tu carro en 3 pasos</h1>
+
+        <div class="autor"><!--El autor, es el circulito, con las iniciales y datos al lado-->
+            <div class="persona">JM</div>
+            <div class="autor-datos">
+                <strong>Equipo FastCar</strong>
+                <p>Actualizado el 28 de octubre de 2026 6 minutos de lectura</p>
+            </div>
+        </div>
+
+        <div class="imagen-articulo">🔧</div><!--Es la imagen grande de la herramienta, que es un emoji-->
+
+        <p>Revisar el aceite toma menos de cinco minutos y puede evitar ciertos daños caros en el motor. Con un trapo limpio y ciertos pasos se podrá saber si un carro necesita más aceite o algún cambio.</p><!--Introducción-->
+
+        <h2 id="paso1">1. Prepara el carro</h2>
+        <p>Estaciona el carro en un lugar plano, apágalo y espera unos 5 minutos para que el aceite baje al fondo. Con el motor frío es más confiable.</p>
+
+        <p class="frase">Regla de oro: revisa el aceite al menos una vez al mes y antes de cualquier viaje de tiempo largo.</p><!--Esta es la frase destacada-->
+
+        <h2 id="paso2">2. Saca y limpia la varilla</h2>
+        <p>Abre el capó ubica la varilla, que suele tener el mango amarillo. Sácala, límpiala, vuelve a meterla hasta el fondo y sácala otra vez.</p>
+
+        <h2 id="paso3">3. Lee el nivel</h2>
+        <p>El aceite debe de quedar entre las dos marcas de la varilla. Si  está por debajo del mínimo, agrega aceite poco a poco. Si se ve negro y espeso, es hora de un cambio.</p>
+
+        <div class="etiquetas"><!--Las palabras claves del articulo-->
+            <span class="etiqueta">#aceite</span>
+            <span class="etiqueta">#mantenimiento</span>
+            <span class="etiqueta">#motor</span>
+            <span class="etiqueta">#consejos</span>
+        </div>
+
+        <h2>Artículos relacionados</h2><!--Otros articulos -->
+        <section class="relacionados">
+
+            <article class="min">
+                <div class="min-img">⚡</div>
+                <h4>Carros eléctricos: ¿Valen la pena?</h4>
+                <p>Por equipo FastCar 6 min</p>
+            </article>
+
+            <article class="min">
+                <div class="min-img">🏎️</div>
+                <h4>Los 5 deportivos más rápidos </h4>
+                <p>Por equipo FastCar 4 min</p>
+            </article>
+
+            <article class="min">
+                <div class="min-img">🚘</div>
+                <h4>Los sedanes más económicos</h4>
+                <p>Por equipo FastCar 5 min</p>
+            </article>
+        </section>
+    </main>
+
+    <aside class="derecha"><!--Es la columna derecha con las tres cajitas -->
+
+        <div class="caja"><!--Para correo y suscribirse -->
+            <h3>Newsletter</h3>
+            <p>Recibe un consejo de carros cada lunes en tu correo.</p>
+            <input type="email" placeholder="tu@correo.com">
+            <button class="boton">Suscribirme</button>
+        </div>
+
+        <div class="caja"><!--Es como el indice, para ir a cada lado que indica -->
+            <h3> Contenido</h3>
+            <ul>
+                <li><a href="#paso1">1. Prepara el carro</a></li>
+                <li><a href="#paso2">2. Saca y limpia la varilla</a></li>
+                <li><a href="#paso3">3. Lee el nivel</a></li>
+            </ul>
+        </div>
+
+        <div class="caja oscura"><!--Esto es el dato curioso-->
+
+            <h3>Dato rápido</h3>
+            <p>Revisar el aceite cada mes ayuda a detectar fugas a tiempo y a alargar la vida del motor.</p>
+        </div>
+    </aside>
+</div>
+
+<footer class="footer"><!--El pie de página, lo ultimo de color oscuro con tres columnas de info-->
+    <div class="foot">
+        <h4>FastCar</h4>
+        <p>EL blog para quienes aman los carros.</p>
+    </div>
+    <div class="foot">
+        <h4>Secciones</h4>
+        <ul>
+            <li><a href="#">Sedanes</a></li>
+            <li><a href="#">Deportivos</a></li>
+            <li><a href="#">Mantenimiento</a></li>
+        </ul>
+    </div>
+    <div class="foot">
+        <h4>Síguenos</h4>
+        <ul>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">Youtube</a></li>
+            <li><a href="#">Facebook</a></li>
+        </ul>
+    </div>
+
+</footer>
+</body>
+</html>

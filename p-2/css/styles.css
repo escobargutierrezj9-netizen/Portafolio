@@ -1,0 +1,139 @@
+
+/* =========================
+   GENERAL
+   ========================= */
+body{
+    margin: 0;
+    font-family: 'Times New Roman', Times, serif;
+    color: #3a3a3a;
+    background-color:#eaf5f2 ;
+}
+/* =========================
+   HEADER
+   ========================= */
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    border-bottom: 2px solid #cccccc;
+}
+
+.logo{
+    font-size: 24px;
+    font-weight: bold;
+
+}
+
+nav{
+    display: flex;
+    gap: 25px;
+}
+
+nav a{
+    text-decoration: none;
+    color: #3a3a3a;
+}
+
+.suscribete{
+    padding: 8px 20px;
+    color: white;
+    background-color: rgb(10, 122, 142);
+    border-radius: 25px;
+}
+/* =========================
+   ETIQUETA (el cuadrito de color de cada tema)
+   ========================= */
+.etiqueta{
+    display: inline-block;
+    padding: 4px 12px;
+    background-color: rgb(142, 225, 255);
+    border-radius: 20px;
+    font-size: 12px;
+}
+/* =========================
+   HERO (la parte grande de arriba)
+   ========================= */
+.parte1{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 50px 30px;
+}
+
+.parte-text{
+    flex: 1;
+}
+.parte-text h1{
+    font-size: 40px;
+    margin:15px 0;
+}
+
+.parte-text p{
+    margin: 0 0 25px 0;
+    line-height: #262525;
+}
+
+.boton-grande{
+    padding: 12px 28px;
+    background-color: #2ec8d3;
+    color: white;
+    border-radius: 20px;
+    font-size:17px ;
+
+}
+
+.parte1-img{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 260px;
+    font-size: 100px;
+    background-color: #cfe9e6;
+}
+/* =========================
+   CATEGORÍAS (los botoncitos)
+   ========================= */
+.categorias{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding: 25px 30px;
+    
+}
+
+.categorias a {
+    padding: 8px 18px;
+    border: 1px solid #cccccc;
+    border-radius: 20px;
+    background-color: white;
+
+}
+
+h2{
+    margin: 10px 30px 20px 30px;
+}
+
+.articulos{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+    padding: 0 30px 40px 30px;
+}
+
+.tarjeta{
+    padding: 15px;
+    border: 1px solid #3a3a3a;
+    border-radius: 10px;
+    background-color: white;
+}
+
+footer{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 30px;
+    background-color: #4b5154;
+    color:white;
+}

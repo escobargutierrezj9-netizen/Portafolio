@@ -1,0 +1,143 @@
+    <!doctype html>
+    <html lang="en">
+    <head>
+        <!-- Ajustes básicos de la página: que se lean bien las tildes y que se vea bien en el celular -->
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <!-- Título que sale en la pestañita del navegador (todavía dice "Bootstrap demo", falta cambiarlo) -->
+        <title>Proyecto-4</title>
+        <!-- Aquí traigo Bootstrap: una herramienta que ya trae botones, menú y tarjetas con estilo listo -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <!-- Aquí conecto mis propios estilos (como el modo noche). OJO: debería apuntar a css/styles.css, ahora solo dice css/ -->
+        <link rel="stylesheet" href="css/">
+    </head>
+    <body>
+        
+        <!-- Parte de Bootstrap que hace funcionar cosas como el menú del celular y el carrusel -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+    
+    <!-- ENCABEZADO: el logo, el menú y el botón de arriba -->
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+        <!-- Nombre de mi página, a la izquierda del menú (todavía dice "Navbar", falta ponerle el nombre) -->
+        <a class="navbar-brand" href="#">Navbar</a>
+        <!-- Botón de las 3 rayitas: solo aparece en el celular y abre el menú -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <!-- Links del menú para pasar de una página a otra -->
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Inicio</a>
+            </li>
+            <li class="nav-item">
+            <a class="nav-link" href="nosotros.html">Nosotros</a>
+            </li>
+            <li class="nav-item">
+            <a class="nav-link" href="productos.html">Productos</a>
+            </li>
+        
+            <li class="nav-item">
+            <!-- OJO: a este link le sobra una comilla al final -->
+            <a class="nav-link" href="contacto.html"">Contáctanos</a>
+            </li>
+            <!-- Botón de "Cambiar a noche". OJO: le falta el id="boton-tema" para que tema.js lo encuentre -->
+            <button type="button" class="btn btn-secondary">Cambiar a noche</button>
+        </ul>
+        <!-- Cajita de búsqueda (por ahora es solo de adorno, no busca nada) -->
+        <form class="d-flex" role="search">
+            <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+            <button class="btn btn-outline-success" type="submit">Search</button>
+        </form>
+        </div>
+    </div>
+    </nav>
+    <!-- HERO: la parte grande de arriba, con el texto a la izquierda y el emoji a la derecha -->
+    <!-- PORTADA: título grande, una frase y el botón para ver el catálogo -->
+    <section class="parte1">
+        <div class="parte1-text" style="text-align: center; margin: 20px;">
+            <h1>Garantizamos stock inmediato y envíos a todo el país para minimizar el tiempo de inactividad de los equipos.</h1>
+            <p>Repuestos y mucho más.....</p>
+            <button type="button" class="btn btn-primary">Ver Catálogo</button>
+        
+            
+        </div>
+
+<!-- Tres tarjetas con lo que ofrecemos, una al lado de la otra (en el celular quedan una debajo de otra) -->
+<div class="row row-cols-1 row-cols-md-3 g-4" style="margin: 20px;">
+    <div class="col">
+        <div class="card h-100">
+        <img src="https://lamaos.com.co/home/wp-content/uploads/2024/04/jason-jarrach-QqXVYmXj8mk-unsplash-scaled-e1712074869443-1536x1351.jpg" class="card-img-top" alt="amg">
+        <div class="card-body">
+            <h5 class="card-title">VAMOS MAS ALLÁ DE OFRECER REPUESTOS</h5>
+            <p class="card-text">Brindamos una solución completa alta en calidad.  Creemos en ofrecer soluciones que no sólo cumplan sino que superen sus expectativas. Desde filtros hasta componentes del tren de rodaje,</p>
+        </div>
+        <!-- Los textos "Last updated 3 mins ago" son de ejemplo de Bootstrap, falta cambiarlos o quitarlos -->
+        <div class="card-footer">
+            <small class="text-body-secondary">Last updated 3 mins ago</small>
+        </div>
+        </div>
+    </div>
+    <div class="col">
+        <div class="card h-100">
+        <img src="https://lamaos.com.co/home/wp-content/uploads/2024/02/costex-tractor-parts-cover-1.png" class="card-img-top" alt="BMW">
+        <div class="card-body">
+            <h5 class="card-title">RÁPIDA RESPUESTA DE IMPORTACIÓN</h5>
+            <p class="card-text">Sobresalimos por nuestra rápida respuesta en la búsqueda de repuestos de maquinaria pesada, ya que contamos con un sistema de importación eficaz y proveedores que aseguran calidad y cumplimiento.</p>
+        </div>
+        <div class="card-footer">
+            <small class="text-body-secondary">Last updated 3 mins ago</small>
+        </div>
+        </div>
+    </div>
+    <div class="col">
+        <div class="card h-100">
+        <img src="https://lamaos.com.co/home/wp-content/uploads/2024/04/ctp-auction-2-e1712093252843.png" class="card-img-top" alt="...">
+        <div class="card-body">
+            <h5 class="card-title">INVENTARIO EXTENSO</h5>
+            <p class="card-text">Explore nuestro extenso inventario con piezas de repuesto de alta calidad. Ya sea que esté en la construcción o en la minería, lo tenemos cubierto. Además de nuestro inventario disponible, contamos con la red más grande de distribuidores a nivel nacional e internacional.</p>
+        </div>
+        <div class="card-footer">
+            <small class="text-body-secondary">Last updated 3 mins ago</small>
+        </div>
+        </div>
+    </div>
+</div>
+
+
+        <!-- PIE DE PÁGINA: redes sociales y formas de contacto -->
+        <footer class="contenedor-final " style="background: rgb(128, 124, 124); text-align:left; justify-content: space-between; display:flex;">
+        
+        <!-- Columna 1: mis redes sociales -->
+        <div class="foot">
+            <h4>Síguenos</h4>
+            <ul>
+                <li><a href="#">Instagram</a></li>
+                <li><a href="#">Youtube</a></li>
+                <li><a href="#">Facebook</a></li>
+            </ul>
+        </div>
+
+        <!-- Columna 2: formas de contacto -->
+        <div class="foot">
+            <h4>Contactanos</h4>
+            <ul>
+                <li><a href="#">Telefono</a></li>
+                <li><a href="#">Gmail</a></li>
+                <li><a href="#">Whatsapp</a></li>
+            </ul>
+        </div>
+
+        
+</footer>
+<!-- Línea final con el nombre de la empresa y el año -->
+<p class="contenedor-centro" style="text-align: center;">&copy; | RepuestosAtlas | 2026 </p>
+    <!-- Aquí conecto tema.js, que es el que activa el modo noche -->
+    <script src="tema.js"></script>
+
+    <!-- Bootstrap otra vez: ya lo había traído arriba, así que esta repetición sobra -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

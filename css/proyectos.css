@@ -1,0 +1,102 @@
+:root{
+    --fondo-principal: #0e1236;
+    --fondo-tarjeta: #122555;
+    --texto-principal: #ffffff;
+    --texto-suave: #ebe2e2;
+    --borde-header: #cccccc;
+    --borde-tarteja: #3a3a3a;
+    --color-botones: #2ec8d3;
+    --boton-tema: rgb(20, 232, 221);
+    --texto-boton-tema: #000000;
+    --sombra-foto:rgba(54,218, 240, 0.35);
+}
+
+body.tema-claro{
+    --fondo-principal: #f8fafc;
+    --fondo-tarjeta: #ffffff;
+    --texto-principal: #0f172a;
+    --texto-suave: #475569;
+    --borde-header: #cbd5e1;
+    --borde-tarteja: #e2e8f0;
+    --color-botones: #0891b2;
+    --boton-tema: #0f172a;
+    --texto-boton-tema: #ffffff;
+    --sombra-foto:rgba(8, 145, 178, 0.25);
+}
+body{
+    margin: 0;
+    font-family: 'Inter', system-ui, sans-serif;;
+    color: var(--texto-principal);
+    background-color:var(--fondo-principal);
+}
+/*header */
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    border-bottom: 2px solid var(--borde-header);
+}
+
+.logo{
+    font-size: 24px;
+    font-weight: bold;
+
+}
+nav{
+    display: flex;
+    gap: 45px;
+}
+
+nav a{
+    text-decoration: none;
+    color: var(--texto-principal);
+}
+.tema{
+    padding: 8px 20px;
+    color: var(--texto-boton-tema);
+    background-color: var(--boton-tema);
+    border-radius: 25px;
+    border: none;
+}
+
+footer{ 
+    width: 100%; /*ocupa todo el ancho de la pantalla */
+    margin-top: 40px; /*separa el footer del contenido de arriba */
+    padding: 20px 30px; /*espacio interno arriba y abajo */
+    background-color: var(--fondo-tarjeta);
+    color: var(--texto-suave);
+    text-align: center; /*centra el texto */
+    border-top: 1px solid var(--borde-tarteja);
+}
+
+@media (max-width: 768px) {
+    header,
+    .parte1 {
+        flex-direction: column;
+        gap: 16px;
+        text-align: center;
+    }
+
+    nav {
+        gap: 16px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .parte1-img {
+        width: 200px;
+        height: 200px;
+    }
+
+    .proyectos,
+    .proyecto1 {
+        grid-template-columns: 1fr;
+    }
+
+    .formulario,
+    .informacion-contacto {
+        float: none;
+        width: 100%;
+    }
+}

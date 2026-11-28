@@ -1,0 +1,209 @@
+
+/*El fondo de toda la pagina*/
+body{
+    background-color:#eaf5f2;/*Color de fondo*/
+    font-family: 'Times New Roman', Times, serif;/*Tipo de letra de toda la Página*/
+}
+
+/*El menú*/
+.activo{/*Enlace de la paǵina*/
+    color: #308389;/*Letra de color agua verde o algo así*/
+    font-weight:bold ;/*Letra en negrilla*/
+}
+
+.navegacion{/*El inicio y Articulos etc*/
+    padding: 20px 30px 0 30px;/*Espacios por dentro = 20 arriba, derecha30, abajo 0 y izquierda 30 */
+    font-size: 13px;/*Letra más pequeña*/
+    color: #8c8a8a;/*color gris*/
+}
+
+.navegacion a {
+    color: #2c8086;/*Los enlaces de color agua verde*/
+    text-decoration: none;/*Le quita el subrayado a los enlaces */
+}
+
+.pagina{/*Las dos columnas articulo y el panel*/
+    display: flex;/*El articulo y el panel quedan uno al lado del otro*/
+    align-items: flex-start;/*cada uno se pega arriba y mide solo lo que necesita */
+    gap: 30px;/*El espacio entre las dos columnas */
+    padding: 20px 30px 40px 30px;/*Espacios por dentro */
+
+}
+
+.articulo{/*La columna grande*/
+    flex: 1;/*Se pone grande y ocupa tood el espacio que sobra */
+}
+
+.derecha{/*La columna pequeña de la derecha*/
+    flex: 0 0 300px;/*No crece ni nada y mide los 300 fijos */
+    flex-direction: column;/*Las cajas se ponen una debajo de la otra*/
+    display: flex;/*Pone la forma ya sea en fila o columna */
+    gap: 20px;/*Espacio entre una caja y lo que sigue */
+}
+
+.articulo h1{/*Los textos del articulo*/
+    font-size: 33px;/*El titulo principal grande*/
+    margin: 25px 0 12px 0;/*Separado del párrafo anterior y pegado al que le sigue */
+
+}
+
+.articulo h2{
+    font-size: 21px;/*Los titulos de cada paso*/
+    margin: 27px 0 12px 0;
+
+}
+
+.articulo p{
+    line-height: 1.7;/*Separa las lineas del párafo para leer cómodo*/
+}
+
+.autor{/*EL autor o perfil*/
+    display: flex;/*EL circulo y sus datos*/
+    align-items: center;/*los dos a la misma altura*/
+    gap: 11px;/*Espacion entre el circulo y el texto*/
+    margin-bottom: 20px;/*El espacio por fuera */
+}
+
+.persona {/*El circulo con las iniciales*/
+    display: flex;
+    justify-content: center;/*Iniciales al centro, de lado a lado*/
+    align-items: center;
+    height: 44px;/*Alto del circulo*/
+    width: 44px;/*ancho del circulo */
+    color: white;/*Letras blancas*/
+    background-color: #31878e;/*fondo agua verde*/
+    font-weight: bold;/*Negrilla*/
+    font-size: 14px;/*Tamaño de las iniciales*/
+    border-radius: 22px;
+}
+
+.autor-datos{
+    display: flex;/*La forma para acomodarlos*/
+    flex-direction: column;/*El nombre arriba y la fecha abajo*/
+}
+
+.autor-datos p{
+    margin: 0;
+    color: #777777;
+    font-size: 12px;
+}
+
+/*La imagen grande*/
+.imagen-articulo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 245px;
+    font-size: 80px;
+    background-color: aquamarine;
+    border-radius: 16px;
+}
+
+.frase{/*La frase destacada*/
+    margin: 20px 0;/*Espacio por fuera */
+    padding: 15px 20px;/*Espacio por dentro*/
+    background-color: #eef7f6;
+    border-left: 4px solid ;
+}
+
+.etiquetas{/*Las palabras claves*/
+    display: flex;/*una al lado de la otra*/
+    gap: 10px;/*Espacio entre una y otra*/
+    margin: 25px 0 ;
+}
+
+.etiquetas .etiqueta{
+    background-color: #e8edf0;
+    color: #555555;
+}
+
+.relacionados{/*Articulos relacionados*/
+    display: flex;/*Las tres tarjetas en fila*/
+    gap: 20px;/*Espacio entre tarjetas*/
+}
+/*Cada tarjeta que miden exactamente igual*/
+.min{
+    flex: 1;
+    border: 1px solid #dfdcdc;
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;/*Corta lo qjue se salga de las esquinas*/
+}
+
+.min-img{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 36px;
+    height: 80px;
+    background-color: #cccccc;
+
+}
+
+.min h4{
+    font-size: 14px;
+    margin: 12px 12px 4px 12px;
+}
+
+.min p{
+    margin: 0 12px 12px 12px;
+    font-size: 12px;
+    color: #7a7979;
+}
+
+.caja{/* las cajas del panel de la derecha*/
+    padding: 20px;
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-radius: 12px;
+}
+
+.caja h3{
+    font-size: 16px;
+    margin: 0 0 10px 0;
+}
+
+.caja p{
+    margin: 0 0 12px 0;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.caja input{/*El campo para escribir elcorreo*/
+    width: 100%;
+    margin-bottom: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    box-sizing: border-box;
+    
+}
+
+.caja .boton{/*El boton para suscribirme*/
+    width: 100%;
+    background-color: #2f7f84;
+    color: white;
+    border-radius: 20px;
+}
+
+.caja li a{
+    color: #2f7f84;
+    text-decoration: none;
+}
+
+.oscura{/*La caja oscura del dato rapido*/
+    background-color: #273339;
+    color: white;
+}
+
+/*El pie de la página*/
+.footer{
+
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 30px;
+    background-color: #4b5154;
+    color:white;
+    
+}
+

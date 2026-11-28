@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/proyectos.css">
+    <link rel="stylesheet" href="css/contacto.css"> <!-- las tres hojas de estilo cargadas  -->
+</head>
+<body> <!-- lo que se va a ver del documento -->
+    <header> <!-- Encabezado superior  -->
+        <div class="logo">JE</div> <!--logo con las iniciales -->
+
+        <nav> <!-- barra de navegación principal -->
+        <a href="index.html">Sobre Mí</a>
+        <a href="proyectos.html">Proyectos</a>
+        <a href="contacto.html">Contacto</a>
+        </nav>
+        <a><button  class="tema" id="boton-tema">Cambiar Tema</button></a>
+    </header>
+    <!-- contenedor principal el cual agrupa el formulario y la información de contacto -->
+    <div class="contenedor"> <!-- formulario de contacto -->
+
+    <section class="formulario">
+        <h2> Envianos un mensaje </h2>
+        <form> <!-- formulario de envio  -->
+            <label for="nombre">Nombre</label> <!-- campo para el nombre, y for conecta la etiqueta con el input pot el id  -->
+            <input type="text" name="nombre" id="nombre" />
+
+            <label for="correo">Correo Electronico</label>
+            <input type="text" name="correo" id="correo" />
+
+            <label for="asunto">Asunto</label>
+            <input type="text" name="asunto" id="asunto" />
+
+            <label for="mensaje">Mensaje</label>
+            <textarea name="mensaje" id="mensaje" rows="5"> </textarea>
+
+            <button type="submit">Enviar</button>  <!-- boton para enviar el formulario  -->
+        </form>
+    </section>
+        <!-- bloque complementario con datos de contacto y ubicación -->
+    <aside class="informacion-contacto">
+        <h2>Información de Contacto</h2>
+        <p><strong>Dirección:</strong> Av 47a # 61-29, Bello - Niquia</p>
+        <p><strong>Teléfono:</strong> +57 318 7386117</p>
+        <p><strong>Correo:</strong> escobargutierrezj9@gmail.com</p>
+        <p><strong>Horario:</strong> Lunes a viernes 6:00 - 18:00</p>
+        <div class="mapa">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3965.3806754189523!2d-75.55727362641746!3d6.344722993645174!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e442fbc37dcfb7b%3A0x3db05a8b3ce87c9e!2sAv.%2047a%20%2361-29%2C%20Ciudad%20Niquia%2C%20Bello%2C%20Antioquia!5e0!3m2!1ses-419!2sco!4v1795816988378!5m2!1ses-419!2sco"  allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>  <!-- Mapa de Google incrustado por iframe -->
+        </div>
+    </aside>
+</div>
+<footer>
+
+        &copy; | Juan Manuel Escobar | Estudiante(ADSO) | 2026
+    </footer>
+    <script src="main.js"></script> <!-- Carga el archivo al final, para que ya exista al ejecutarse -->
+</body>
+</html>

@@ -1,0 +1,37 @@
+/* MODO NOCHE
+   Estas reglas solo funcionan cuando la página tiene la clase "oscuro".
+   El botón de "Cambiar a noche" (con ayuda de tema.js) pone y quita esa clase. */
+
+/* Fondo casi negro y letras casi blancas en toda la página */
+body.oscuro {
+    background-color: #121212;
+    color: #f1f1f1;
+}
+
+/* La barra de arriba (menú) se pone gris oscuro */
+body.oscuro .navbar {
+    background-color: #1e1e1e !important;
+}
+
+/* Los links del menú y el nombre de la página se ponen claritos para que se lean */
+body.oscuro .nav-link,
+body.oscuro .navbar-brand {
+    color: #f1f1f1;
+}
+
+/* Las tarjetas también se oscurecen */
+body.oscuro .card {
+    background-color: #1e1e1e;
+    color: #f1f1f1;
+    border-color: #333;
+}
+
+/* El pie de página se pone gris oscuro */
+body.oscuro footer {
+    background-color: #2b2b2b !important;
+}
+
+/* Los links del pie de página se ven en azul claro */
+body.oscuro footer a {
+    color: #8ab4f8;
+}

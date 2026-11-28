@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Mí</title>
+    <link rel="stylesheet" href="css/styles.css"> <!--enlaza la hoja de estilos CSS -->
+</head>
+<body> <!--Este es el cuerpo principal, todo lo visible -->
+
+    <!-- ENCABEZADO: el logo, el menú y el botón de arriba -->
+    <header>
+        <div class="logo">JE</div>
+
+        <!-- Menú de navegacion principal, para ver las otraspartes de la pagina  -->
+        <nav>
+        <a href="#">Sobre Mí</a>
+        <a href="proyectos.html">Proyectos</a>
+        <a href="contacto.html">Contacto</a>
+        </nav>
+
+    <!-- boton para cambiar de oscuro a claro -->
+        <a><button  class="tema" id="boton-tema">Cambiar Tema</button></a>
+    </header>
+    <!-- Presentación principal -->
+    <section class="parte1">
+        <div class="parte1-text">
+            <h1>Hola, soy Juan Manuel <br> Escobar</h1> <!--Título principal, nombre con salto de línea  -->
+            <h3>Estudiante de Desarrollo</h3> <!--Subtitulo  -->
+            <p>Creo experiencias modernas,rápidas y accesibles utilizando una buena tecnología.</p>  <!-- Descripción breve  -->
+
+            <!-- enlace de los botones, para dirigirse a las otras partes de la página web  -->
+            <a href="proyectos.html"><button class="boton-grande">Ver proyectos</button></a>
+            <a href="contacto.html""><button class="boton-lado-derecho" >Contactar</button></a>
+        </div>
+
+            <!-- imagen principal -->
+        <img src="imagenes-destacadas/imagen (1).jpg" alt="" class="parte1-img">
+    </section>
+
+    <h2>Proyectos destacados</h2> <!--Subtitulo -->
+    <section class="proyectos"> <!-- contenendor de las tarjetas principales, en este caso 3  -->
+
+        <article class="tarjeta">
+            <a href="p-2/index.html" target="_blank"><img src="imagenes-destacadas/p-2.png" alt="Proyectos  destacados 1" ></a> <!-- Imagen enlazada para el primer proyecto que abre en una pestaña nueva  -->
+            <h2>Fast Car</h2>
+            <p>Prototipo de blog automotriz llamado FastCar, estructurado con barra de navegación superior, sección principal (hero) con llamado a la acción, filtros por categorías.</p>
+        </article>
+
+        <article class="tarjeta">
+            <a href="p-6/index.html" target="_blank"><img src="imagenes-destacadas/p-6.png"  alt="Proyectos destacados 2" ></a><!-- Imagen enlazada para el segundo proyecto que abre en una pestaña nueva  -->
+            <h2>Soluciones Tecnológicas</h2>
+            <p>Diseño de portada para una página web de soluciones tecnológicas con menú superior, mensaje principal de bienvenida y tres cuadros informativos de servicios.</p>
+        </article>
+
+        <article class="tarjeta">
+            <a href="p-1/index.html" target="_blank"><img src="imagenes-destacadas/p-1.png" alt="Proyectos destacados 3" ></a><!-- Imagen enlazada para el tercer proyecto que abre en una pestaña nueva  -->
+            <h2>CardPlanet</h2>
+            <p>Prototipo de portal automotriz llamado CarPlanet, construido con componentes de Bootstrap barra de navegación superior con buscador, etiquetas o badges de marcas y una cuadrícula.</p>
+        </article>
+
+    </section>
+
+    <footer>
+
+        &copy; | Juan Manuel Escobar | Estudiante(ADSO) | 2026
+    </footer>
+
+    <script src="main.js"></script> <!-- Carga el archivo al final, para que ya exista al ejecutarse -->
+</body>
+</html>

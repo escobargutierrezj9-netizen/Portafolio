@@ -1,0 +1,76 @@
+
+/*  ESTILO GENERAL */
+/* Fondo con degradado, letra Arial, texto centrado y sin márgenes del navegador */
+body{
+    background: linear-gradient(90deg, white, rgb(169, 255, 254)); /* Esto es el degradado el cual investigue en google para colocarlo*/
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+    margin: 0;
+    text-align: center;
+}
+
+/* BARRA DE NAVEGACIÓN */
+/* Caja gris, centrada, con esquinas redondeadas.
+   overflow: hidden hace que envuelva al logo, que flota */
+header {
+    width: 85%;
+    margin: 0 auto;
+    padding: 10px 45px;
+    border-radius: 25px;
+    overflow: hidden;
+    background-color: rgba(205, 211, 211, 0.46);
+    text-align: right;
+}
+
+/* Para el tamaño de la letra*/
+h1{
+    font-size: 50px;
+}
+
+/* Separación entre los enlaces del menú y sin subrayado */
+nav a{
+    margin-left: 15px;
+    text-decoration: none;
+}
+
+/* Logo a la izquierda, grande y en negrilla */
+.logo{
+    float: left;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+
+/* BOTÓN GET STARTED  */
+.boton-inicio button{
+    padding: 12px 30px;
+    background-color: #34e8dc;
+    color: #ffffff;
+    border: none;font-family: inherit;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+
+/* ---------- TARJETAS */
+/* Es la caja que agrupa las tarjetas */
+.contenedor{
+    margin: 40px 40px;
+    overflow: hidden;
+}
+
+/* Cada tarjeta mide 30% y flota a la izquierda, así quedan las tres en una fila.
+   box-sizing hace que el padding y el borde cuenten dentro del 30% */
+.parte{
+    width: 30%;
+    margin: 0 1.5%;
+    padding: 25px;
+    border-radius: 50px;
+    background-color: #ffffff;
+    float: left;
+    box-sizing: border-box;
+    border: 1px solid;
+    text-align: left;
+}

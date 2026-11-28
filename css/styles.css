@@ -1,0 +1,213 @@
+/* GENERAL*/
+
+ :root{ /*variables globales, las del tema oscuro por defecto  */
+    --fondo-principal: #0e1236; /*fondo general de la pagina */
+    --fondo-tarjeta: #122555;   /*fondo de las tarjetas*/
+    --texto-principal: #ffffff; /* color principal para textos y nlaces */
+    --texto-suave: #ebe2e2; /* color secundario para textos*/
+    --borde-header: #cccccc; /* color del borde inferior del encabezado*/
+    --borde-tarteja: #3a3a3a;/*color borde de las tarjetas  */
+    --color-botones: #2ec8d3;/*color fondo de los botones principales */
+    --boton-tema: rgb(20, 232, 221);/* color de fondo del boton de cambió de tema */
+    --texto-boton-tema: #000000;/* color del texto dentro del boton*/
+    --sombra-foto:rgba(54,218, 240, 0.35);/*sombra al rededor de la foto principal */
+}
+
+body.tema-claro{/* las variables del body pero cuando se hace el cambio de tem claro  */
+    --fondo-principal: #f8fafc;
+    --fondo-tarjeta: #ffffff;
+    --texto-principal: #0f172a;
+    --texto-suave: #475569;
+    --borde-header: #cbd5e1;
+    --borde-tarteja: #e2e8f0;
+    --color-botones: #0891b2;
+    --boton-tema: #0f172a;
+    --texto-boton-tema: #ffffff;
+    --sombra-foto:rgba(8, 145, 178, 0.25);
+}
+body{/*EL estilo de toda la pagina */
+    margin: 0;/* elimina el margen por defecto del navegador */
+    font-family: 'Inter', system-ui, sans-serif;/*el tipo de letra  */
+    color: var(--texto-principal);/*aplica el color del texto  */
+    background-color:var(--fondo-principal);/*aplica el color de fondo  */
+}
+
+/* HEADER contenedor superior  */
+header{
+    display: flex;/*pone el diseño en fila */
+    justify-content: space-between;/* separa logo, menú y boton a los extremos */
+    align-items: center;/* centra de manera vertical los elementos */
+    padding: 15px 30px;/* el espaciado interno de arriba y abajo o tambien a los lados */
+    border-bottom: 2px solid var(--borde-header);/*una linea divisora inferior  */
+}
+
+.logo{ /*estilo de las iniciales del logo */
+    font-size: 24px;/*Tamaño de la letra  */
+    font-weight: bold;/*aumenta el grosor del texto para mostrarlo en negrita */
+
+}
+nav{/*Contenedor de los enlaces de navegacion */
+    display: flex;/* */
+    gap: 45px;/* separacion horizontal para los enlaces  */
+}
+
+nav a{ /* enlaces del menú de navegación */
+    text-decoration: none; /* Quita el subrayado que le da por defecto */
+    color: var(--texto-principal);
+}
+.tema{ /*boton para cambiar entre temas, oscuro y claro  */
+    padding: 8px 20px;
+    color: var(--texto-boton-tema);
+    background-color: var(--boton-tema);
+    border-radius: 25px; /* redondea los border  */
+    border: none; /* quita el subrayado del borde */
+    cursor: pointer;/* cambia el puntero por la manito*/
+}
+ /*Secciín principal de presentación  */
+
+.parte1{/* contenedor principal de presentacion */
+    display: flex;
+    align-items: center; /* alinea el tema al centro */
+    gap: 40px;
+    padding: 50px 30px;
+}
+
+.parte-text{ /*columna de texto  */
+    flex: 1;/* ocupa el espacio que queda disponible */
+}
+.parte-text h1{
+    font-size: 40px;
+    margin:15px 0;
+}
+
+.parte-text p{/* parrafo descriptivo dentro del bloque de texto */
+    margin: 0 0 25px 0;
+    line-height:1.6;
+}
+
+.contenedor {
+    max-width: 1100px;
+    margin: 0 auto;/* centra horizontalmente el contenedor */
+    padding: 0 2rem;
+}
+
+.boton-grande{/* boton (ver proyectos)*/
+    padding: 12px 28px;
+    background-color: var(--color-botones);
+    color: var(--texto-principal);
+    border-radius: 20px;
+    border: none;
+    font-size:17px ;
+    cursor: pointer;
+    
+    
+
+}
+
+.boton-lado-derecho{/*boton secundario (contactar) */
+    padding: 12px 28px;
+    background-color: var(--color-botones);
+    color: var(--texto-principal);
+    border-radius: 20px;
+    border: none;
+    font-size:17px ;
+    cursor: pointer;
+}
+
+h2{/*margen exterior para titulos */
+    margin: 30px;
+}
+
+
+.parte1-img{/* imagen circular personal*/
+    margin: auto;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%; /* convierte el cuadrado en un circulo perfecto*/
+    border: 4px solid var(--color-botones); 
+    box-shadow: 0 10px 30px var(--sombra-foto);
+    
+}
+
+
+/* parte de proyectos destacados  */
+.proyectos{ /* 3 columnas iguales para las tarejtas */
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px; /*n espacio entre filas y columnas  */
+    padding:  20px 30px;
+    
+}
+
+.tarjeta{/* tarjeta individual de cada tarjeta */
+    padding: 15px;
+    border: 1px solid var(--borde-tarteja);
+    border-radius: 12px;
+    background-color: var(--fondo-tarjeta);
+    
+}
+
+.tarjeta img{/* imagen dentro de cada tarjeta */
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover; /*Ajusta la imagen sin deformarla  */
+    border-radius: 6px;
+}
+
+.tarjeta h2{/* titulo dento de cada tarjeta */
+    margin: 14px 0 0 0 ;
+    font-size: 20px;
+}
+
+.tarjeta p {/*descripcion dentro de cada tarjeta */
+    font-size: 17px;
+    margin: 28px;
+    line-height: 1.6; /*altura de la linea  */
+}
+
+footer{ 
+    width: 100%; /*ocupa todo el ancho de la pantalla */
+    margin-top: 40px; /*separa el footer del contenido de arriba */
+    padding: 20px 30px; /*espacio interno arriba y abajo */
+    background-color: var(--fondo-tarjeta);
+    color: var(--texto-suave);
+    text-align: center; /*centra el texto */
+    border-top: 1px solid var(--borde-tarteja);
+}
+
+
+
+
+/* Diseño responsive para pantallas de celular y tablets */
+@media (max-width: 768px) {
+    /*comprime verticalmente el header y la seccion principal  */
+    header,
+    .parte1 {
+        flex-direction: column;
+        gap: 16px;
+        text-align: center;
+    }
+    /*Ajusta el menu para que envuelva y se centre en pantallas estrechas  */
+    nav {
+        gap: 16px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    /* reduce el tamaño de la foto personal en celulares */
+    .parte1-img {
+        width: 200px;
+        height: 200px;
+    }
+    /* pasa los proyectos a una sola columna */
+    .proyectos,
+    .proyecto1 {
+        grid-template-columns: 1fr;
+    }
+    /*ocupa todo el ancho del formulario e informacion de contacto*/
+    .formulario,
+    .informacion-contacto {
+        float: none;
+        width: 100%;
+    }
+}
