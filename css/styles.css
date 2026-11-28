@@ -63,6 +63,16 @@ nav a{ /* enlaces del menú de navegación */
     border: none; /* quita el subrayado del borde */
     cursor: pointer;/* cambia el puntero por la manito*/
 }
+
+.boton-cv{
+    padding: 8px 20px;
+    color: var(--texto-boton-tema);
+    background-color: var(--boton-tema);
+    border-radius: 25px; /* redondea los border  */
+    border: none; /* quita el subrayado del borde */
+    cursor: pointer;/* cambia el puntero por la manito*/
+    
+}
  /*Secciín principal de presentación  */
 
 .parte1{/* contenedor principal de presentacion */
@@ -209,5 +219,13 @@ footer{
     .informacion-contacto {
         float: none;
         width: 100%;
+    }
+
+    footer{
+        padding: 15px;
+        width: 100%;
+        font-size: 13px;
+        text-align: center;
+
     }
 }
