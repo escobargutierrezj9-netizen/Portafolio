@@ -25,7 +25,7 @@ body.tema-claro{
 }
 body{
     margin: 0;
-    font-family: 'Inter', system-ui, sans-serif;;
+    font-family: 'Inter', system-ui, sans-serif;
     color: var(--texto-principal);
     background-color:var(--fondo-principal);
 }
@@ -89,8 +89,7 @@ footer{
         height: 200px;
     }
 
-    .proyectos,
-    .proyecto1 {
+    .proyectos{
         grid-template-columns: 1fr;
     }
 

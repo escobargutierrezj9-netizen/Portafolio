@@ -100,7 +100,7 @@ input,textarea{/*campos de texto y area de mensaje */
     box-sizing: border-box; /*Incluye el borde y el padding en el ancho del elemento*/
 }
 
-button{/*botones de envio y accion general*/
+form button{/*botones de envio y accion general*/
     margin-top: 20px;
     padding: 10px 25px;
     border:2px solid var(--borde-campo);
@@ -151,8 +151,7 @@ footer{
         height: 200px;
     }
 
-    .proyectos,
-    .proyecto1 {
+    .proyectos{
         grid-template-columns: 1fr;
     }
 
