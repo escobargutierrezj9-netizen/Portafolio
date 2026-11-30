@@ -171,6 +171,7 @@ footer{
     color: var(--texto-suave);
     text-align: center; /*centra el texto */
     border-top: 1px solid var(--borde-tarteja);
+    box-sizing: border-box;
 }
 
 
@@ -212,6 +213,7 @@ footer{
         width: 100%;
         font-size: 13px;
         text-align: center;
+
 
     }
 }
